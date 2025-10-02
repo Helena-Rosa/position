@@ -1,0 +1,56 @@
+.frases{
+    display: flex;
+    padding: 50PX;
+    
+}
+
+
+.frase1{
+    width: 100%;
+    height: 100px;
+    color: rgb(241, 12, 12);
+    font-size: 50px;
+    right: 100px;
+    position: static;
+    text-align: right;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+
+.frase2{
+    width: 100%;
+    height: 100px;
+    color: black;
+    font-size: 50px;
+    text-align: right;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.frase3{
+    width: 100%;
+    height: 100px;
+    color: black;
+    font-size: 50px;
+    text-align: right;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.frase4{
+    width: 100%;
+    height: 100px;
+    background-color: rgb(252, 0, 50);
+    font-family: 40px;
+    color: #fff;
+    text-align: right;
+    font: 500;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+.imagem_maior{
+    height: 100vh;
+}
